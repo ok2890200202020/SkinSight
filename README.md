@@ -276,7 +276,7 @@ If you use this code in your research or project, please cite both the original 
   author = {Kulkarni, Ojal},
   title = {SkinSight: Multimodal Skin Lesion Diagnosis},
   year = {2025},
-  url = {https://github.com/abhinav30219/SkinSight}
+  url = {[https://github.com/abhinav30219/SkinSight](https://github.com/ok2890200202020/SkinSight/)}
 }
 ```
 
