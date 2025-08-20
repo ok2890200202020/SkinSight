@@ -273,7 +273,7 @@ If you use this code in your research or project, please cite both the original 
 }
 
 @software{agarwal2025skinsight,
-  author = {Agarwal, Abhinav},
+  author = {Kulkarni, Ojal},
   title = {SkinSight: Multimodal Skin Lesion Diagnosis},
   year = {2025},
   url = {https://github.com/abhinav30219/SkinSight}
